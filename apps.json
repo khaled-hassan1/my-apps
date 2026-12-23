@@ -1,9 +1,10 @@
 {
-  "headingAr": "تطبيقات عملائنا",
-  "heading": "Our clients' apps",
+  "headingAr": "تطبيقات مميزة",
+  "heading": "Featured apps",
   "badgeAr": "برعاية",
   "badge": "Sponsored",
-  "contact": "",
+  "whatsapp": "+201005813362",
+  "email": "khaled.ghaly303@gmail.com",
   "apps": [
     {
       "package": "com.anime.mpc3_anime_free",
