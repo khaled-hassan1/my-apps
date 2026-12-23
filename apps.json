@@ -35,11 +35,109 @@
       "installs": "10K+"
     },
     {
+      "package": "com.coding.quiz_app",
+      "title": "Questions in Tajweed",
+      "titleAr": "أسئلة على التجويد(شهادة تقدير)",
+      "icon": "https://play-lh.googleusercontent.com/I5E17IKBe-jtQn_Pe-Ca90ZO1insD5Dzkd-37ypDtuQEszHp-SmbdC_YQQC5MTYfAz_FKZynK9DemPVGGoZGYbs=w144-h144",
+      "installs": "10K+"
+    },
+    {
+      "package": "com.anime.dubbed_cartoon_series_free",
+      "title": "يلا كرتوني",
+      "titleAr": "يلا كرتوني",
+      "icon": "https://play-lh.googleusercontent.com/-XZMSSywwAHyTcCjjIfMfFQn5A4dA6n2CJ6p72HueTdfvBVRE9pTHHKFKe5mKTmVkevYbXCS2uGrEIQtvd2eJ7A=w144-h144",
+      "installs": "5K+"
+    },
+    {
+      "package": "com.kg.tmdb",
+      "title": "NovaStream - TV & Movies",
+      "titleAr": "نوفا ستريم",
+      "icon": "https://play-lh.googleusercontent.com/v_qJMr08WbvGsvxBJN-j-FSVtVqNGK3Dv7Qlum8rXSNsxLFwhkfIrrEnVbAnDnr1ptPYKqSJM4f9657l7hU4jg=w144-h144",
+      "installs": "5K+"
+    },
+    {
+      "package": "com.kg.youtube_videos",
+      "title": "عروض مصر",
+      "titleAr": "عروض مصر",
+      "icon": "https://play-lh.googleusercontent.com/J6CxZr7pXtOMuSqPH3P-VhkYqqLU0296jrq-B6yovbBuGCyvWqZJJ7U0s3VX0O3B0SWDOpESxlrTcXY1EjFY1uU=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.az.animeverse",
+      "title": "عالم الأنمي | Anime World",
+      "titleAr": "عالم الأنمي | Anime World",
+      "icon": "https://play-lh.googleusercontent.com/judUY-pMvaKDMQU2lz9-8cVRzzQVngzKlgr6SNKReva8Ddrf2z4cqgJ5ikEIKxE8S-fdtIV5gYVhb66aaVvjB70=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.kg.recaps_movie_series",
+      "title": "ملخصات الأفلام والمسلسلات",
+      "titleAr": "ملخصات الأفلام والمسلسلات",
+      "icon": "https://play-lh.googleusercontent.com/eDfmLp0IfL7tj1CvEddj6vsY0-mEUMtyWyXwPi5pUHpVAcB77kFUPPJChFloEAnHDioVBjzHaYHmVUo5ENYvm4M=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.kg.qasas_quran",
+      "title": "قصص الأنبياء والقرآن",
+      "titleAr": "قصص الأنبياء والقرآن",
+      "icon": "https://play-lh.googleusercontent.com/nzgMCshLJafwz88FlQrwQ3qLxoAnQ3QNZtvmvStBXRJ5QXEssztEurh_3ntcRnj1lVC8D5W6eRRXGvo_eLEy7SI=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.yallashoghl.app",
+      "title": "يلا شغل",
+      "titleAr": "يلا شغل",
+      "icon": "https://play-lh.googleusercontent.com/NW-FDzaJAU1gFe_Dmt_1u_iEtVavk0Mz6hN6XsyyuuMc5rYEWQgXxdc8AXZGpsf5YiGomciM9T_oG4y_JJLqjLU=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.kg.pocketduel303",
+      "title": "Planet Smash 3D",
+      "titleAr": "Planet Smash 3D",
+      "icon": "https://play-lh.googleusercontent.com/0-_WkBDbFgf4mwJeUtjHidSWORi3Iek_s6damKGBpfHlNQoPNKYkLgn9TGQfsjHc7DdarmKGyNozLwNgGtWIJw=w144-h144",
+      "installs": "500+"
+    },
+    {
+      "package": "com.code.online_games",
+      "title": "Game World",
+      "titleAr": "عالم الألعاب",
+      "icon": "https://play-lh.googleusercontent.com/8tkpmyl56aBCZHu76sQOo5NkLZ3ttG4PCfdDismTDdFN6FxKaJBumr5pEq4ME-T6ovZDNwi2MGBQSE_62RGwCg=w144-h144",
+      "installs": "500+"
+    },
+    {
       "package": "com.kg.retrohub",
       "title": "دوسة: دليل ألعاب كلاسيكية",
       "titleAr": "دوسة: دليل ألعاب كلاسيكية",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbg3AkScZg_zpQRmvYqw4RLOJ3reDCcgJJmxSEBfF3RRXV-J8ChtOXpuazMsqi9mhLzV-yC8WzGbamhfngAMYENXBf5A=w144-h144",
       "installs": "500+"
+    },
+    {
+      "package": "com.az.quiz_app_2",
+      "title": "أسئلة على التجويد 2",
+      "titleAr": "أسئلة على التجويد 2",
+      "icon": "https://play-lh.googleusercontent.com/RHUQaFzw01Ym6GsXcl5BbzWw3iCZt4SMFRtjdSbWZuuivpqrE7792gpYeyPFvL7Y-IVpDjQ73oRF96HiFbDMLfY=w144-h144",
+      "installs": "500+"
+    },
+    {
+      "package": "com.kg.tales_and_stories",
+      "title": "حواديت وحكايات",
+      "titleAr": "حواديت وحكايات",
+      "icon": "https://play-lh.googleusercontent.com/J0JSqLRAsQDPig9c_oZEjGk0bPEWkVLZAiS8WBnUGth9HF-zqNsx3ajvAtkDJn3LcsxLVkxmTN3KFKvvRm8ulg=w144-h144",
+      "installs": "100+"
+    },
+    {
+      "package": "com.kg.forty",
+      "title": "الأربعون النووية",
+      "titleAr": "الأربعون النووية",
+      "icon": "https://play-lh.googleusercontent.com/NdyMEwDUvpOB6KT-qCE5pTC2s7Y-i6ESRgQFnLM_5U3kjH0HfysWOvdZOTZe77SpKMrhmWoAwK5lXccVGUh2=w144-h144",
+      "installs": "100+"
+    },
+    {
+      "package": "com.kg.himma",
+      "title": "Himma: Quran Hifz & Halaqa",
+      "titleAr": "همة: تحفيظ القرآن والحلقات",
+      "icon": "https://play-lh.googleusercontent.com/OcYB9JaaYqAZ-BvubiwPHO8VSYeSGtk5ASdAw-svm44SZWw6YBuZffZm78XwZJ_51izgGl6Y4ZhBWl7RB1NsgXU=w144-h144",
+      "installs": "100+"
     },
     {
       "package": "com.aliesmaiel.thabat",
@@ -70,6 +168,13 @@
       "installs": "50+"
     },
     {
+      "package": "com.khaled.castle_battle",
+      "title": "حرب القلاع | Castle Wars",
+      "titleAr": "حرب القلاع | Castle Wars",
+      "icon": "https://play-lh.googleusercontent.com/qRsxvjCbTnafOB3YoxA7ooRtXrpvYcU9DsxgiVLXIreZdkgxrAiBqhwMwABuii9k8jaMOJ_ttDZNkuDNLHOTsA4=w144-h144",
+      "installs": "50+"
+    },
+    {
       "package": "com.kg.crazyshark303",
       "title": "Crazy Shark",
       "titleAr": "Crazy Shark",
@@ -81,6 +186,27 @@
       "title": "Boeing Flight Simulator",
       "titleAr": "Boeing Flight Simulator",
       "icon": "https://play-lh.googleusercontent.com/nC9GuXEYxgdnDj8fGgB0oDfndWwFvPDN9dpuFac8OCA53xi7COgEA9iuNknqphHasEXdoqZBzutSa0TWxGRr=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kg.mr_flip303",
+      "title": "Mr Flip: Backflip Challenge",
+      "titleAr": "Mr Flip: تحدي القفز",
+      "icon": "https://play-lh.googleusercontent.com/X38EL6BZufJweSMioaR1IDhqqClpAXtVpsOhh8tqAPpHBYvmoCxJNVXeb4_Ii9PD_YkV56vZ4wOK6oPoif42Zw=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.khaled.arcade_hub",
+      "title": "Arcade Hub: 6 Classic Games",
+      "titleAr": "أركيد هب: ٦ ألعاب كلاسيكية",
+      "icon": "https://play-lh.googleusercontent.com/GnoPzHY2sDj6ip2bQpkeajeoLZ8fgZsVcJP02-R6lMlIYxJ3rmOmM8kIICAFFOzLgPlT33NqXRCkwfY9HoLARwM=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kg.trafficroad303",
+      "title": "Traffic Road",
+      "titleAr": "Traffic Road",
+      "icon": "https://play-lh.googleusercontent.com/e1zJJuC30ZFoW47oBt2RGeYzlCrxPUnoPeRFH0OIRORc5s_SPU_BLetxblF90D7U_K2qgAgLVKqCswd60225Ew=w144-h144",
       "installs": "10+"
     },
     {
@@ -105,6 +231,13 @@
       "installs": "10+"
     },
     {
+      "package": "com.kg.neon_air_hockey",
+      "title": "Neon Hockey",
+      "titleAr": "Neon Hockey",
+      "icon": "https://play-lh.googleusercontent.com/HDdd6fVeHD2ufEZ8S7_XzycE0JMq3ZqoRDuxA2aCebwNR1oGxgeLhquC7f0aOT1YKiSY1s2yhGQoTRCXhWk75jk=w144-h144",
+      "installs": "10+"
+    },
+    {
       "package": "com.kg.gameharbor303",
       "title": "Game Harbor",
       "titleAr": "Game Harbor",
@@ -112,10 +245,59 @@
       "installs": "10+"
     },
     {
+      "package": "com.kg.slope303",
+      "title": "Slope: Neon Ball Run",
+      "titleAr": "Slope: تحدي الكرة النيون",
+      "icon": "https://play-lh.googleusercontent.com/11bfiYeStcrG0SJ45TvrpWOS7JHWQq097WQwHrProJjUm2gHOv4UGK2a6lQ5Hs4CESj5Y_u9E96YS4R8a_p2EA=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.shaqlabaz.games",
+      "title": "Shaqlabaz: Party Games",
+      "titleAr": "شقلباظ: الأصدقاء والعائلة",
+      "icon": "https://play-lh.googleusercontent.com/a4m8iSkQxAdVfzoNZcJbuC_paH4ECD9mSDGB2krsJifSXcLiABP2ebIecjY4QZkGA81TA5SLK23-omJMHgtJ=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kg.azbikextreme303",
+      "title": "Bike Xtreme",
+      "titleAr": "Bike Xtreme",
+      "icon": "https://play-lh.googleusercontent.com/X-jMBdZQk4SrddZkIJ4bmXjq8TSJZC79JpziZnHZ10Bzlzv6CvRWeQNnriCQUmA3xnWEhV0orC7xS6zkfBHFbOQ=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kgapps.break_boredom",
+      "title": "اكسر الملل: ألعاب ومواقع ممتعة",
+      "titleAr": "اكسر الملل: ألعاب ومواقع ممتعة",
+      "icon": "https://play-lh.googleusercontent.com/DnGuidlORCx0I1lZ3WPuTqzBpnbr7PqlffYb96gDWZS7XGFPFJHyhq3J2UTX1T9xzr5qfFx0FdHbbOL7HgYxWQ=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kg.cashdashreflex303",
+      "title": "Cash Dash: Reflex Challenge",
+      "titleAr": "Cash Dash: Reflex Challenge",
+      "icon": "https://play-lh.googleusercontent.com/Yh2EpoX3nw3JkbwMnmAjjbkqFx3iRsnOdevVO8ChH7my_p5pfOYXDmqoTkj-1wiscd_a1Kq1Rr-8Xg8IskwNyeQ=w144-h144",
+      "installs": "10+"
+    },
+    {
       "package": "com.kg.towerrise303",
       "title": "Tower Rise",
       "titleAr": "Tower Rise",
       "icon": "https://play-lh.googleusercontent.com/3JgFgKTwEhTEPT7J-FsBs1wduRYaDKaVwzAyOkViHlHSaO30P-ROoJ65xeZkxVzBZJL-9BImw2DBzNrWkWOBAA=w144-h144",
+      "installs": "5+"
+    },
+    {
+      "package": "com.kg.aztrafficrally303",
+      "title": "Traffic Rally",
+      "titleAr": "Traffic Rally",
+      "icon": "https://play-lh.googleusercontent.com/B_3qFG8u6yovGBg9lezw52BMMY74ddEY2cb_cdQ3qiuGtJeENXSP7apr1EhcI6gtfArz3DtRbiDo2URDpYa7m2k=w144-h144",
+      "installs": "5+"
+    },
+    {
+      "package": "com.kg.aladdinnasirasrevenge",
+      "title": "صاحب المصباح",
+      "titleAr": "صاحب المصباح",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYHlZ2Sf6xDOvrc_DSftiHPwI2oGIINZ9ekFPbon1RPoprUeMif61E8DnFgws5vG0V8JHW17fMxwIWCehuicRti_VB1XGE=w144-h144",
       "installs": "5+"
     },
     {
@@ -133,6 +315,20 @@
       "installs": "5+"
     },
     {
+      "package": "com.kg.skylinesprint303",
+      "title": "Skyline Sprint",
+      "titleAr": "Skyline Sprint",
+      "icon": "https://play-lh.googleusercontent.com/5i-5B8xNwc6jX-aOA6RbhrcG6FbaXP1FUInZTEFdfJ9r1J4-isdbsjaQaBKCS9SNjVCokorxPuwRiq9chF5wDA=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.cargomagnet303",
+      "title": "Cargo Magnet",
+      "titleAr": "Cargo Magnet",
+      "icon": "https://play-lh.googleusercontent.com/CUnoVhWm3rfF0l0h1xUS2rNf1dKoiT_950X7zB8oHxkjTJHXmX2x7VfaVC5XyYKouPzAp4spEry_LxcAQfHIZDo=w144-h144",
+      "installs": "1+"
+    },
+    {
       "package": "com.kg.whiskerhop303",
       "title": "Whisker Hop",
       "titleAr": "Whisker Hop",
@@ -144,6 +340,13 @@
       "title": "Spinblade Arena",
       "titleAr": "Spinblade Arena",
       "icon": "https://play-lh.googleusercontent.com/ZpoAX-WgQC45W3iMckfpiZtqdnN9a-BsEUl0OiI6uIBd8hZmlyuwVhHomGVpMoYDMrvea9H20XQaU-uTh7T_og=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.featherdash303",
+      "title": "Feather Dash | الدجاجة",
+      "titleAr": "Feather Dash | الدجاجة",
+      "icon": "https://play-lh.googleusercontent.com/csLjpA4nulyZW_fGo210zYWsbQFzTPtxuOCCgSyw3_AOY9Tz8kxM80sk_dZKXa-zDVajlYAsICxK2-Efmgbh=w144-h144",
       "installs": "1+"
     },
     {
@@ -161,10 +364,45 @@
       "installs": "1+"
     },
     {
+      "package": "com.kg.peakboundclimb303",
+      "title": "Peakbound",
+      "titleAr": "Peakbound",
+      "icon": "https://play-lh.googleusercontent.com/sqlw5N_VQ07lxMjaH90juGJ4RZTI0Z99TJJmtKoSzKQFdj_cTd7PCULqHsgUD1pb8_dyduUlX34Fhr0p0DCzww=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.skylineflightstunts303",
+      "title": "Skyline Flight Stunts",
+      "titleAr": "Skyline Flight Stunts",
+      "icon": "https://play-lh.googleusercontent.com/eqSfF2Q-UFeXAD27O4LtmUh7RXmtGd2YGQ-a_QACiQbKtDeeQ5jBrXTohl57wvk6dZ9DDKnsLd_ubW6j3p4AejI=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.orbitmerge303",
+      "title": "Orbit Merge",
+      "titleAr": "Orbit Merge",
+      "icon": "https://play-lh.googleusercontent.com/5aWeHtZQ91nhFf3yZ8p4jBclH0gFRd03pINv-MqDxjzMXkJVr5yBgPL6j6qlSrBjL6G-Jd9mw5U6qw_Xbf1PjQ=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.lineboundrescue",
+      "title": "Linebound Rescue",
+      "titleAr": "Linebound Rescue",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBCwB8DUTB_jOWOr02yPTyB-xKyVQWFK6y3SBGG8t5pQQrBjtgMPQLAZ2EiA-lgORlCqx4NcGYwn1aTL4oBw-YMnv8Yw=w144-h144",
+      "installs": "1+"
+    },
+    {
       "package": "com.kg.agentshadow303",
       "title": "Agent Shadow",
       "titleAr": "Agent Shadow",
       "icon": "https://play-lh.googleusercontent.com/5k0YPCqXM_CwCXmMayAG1C23e6pO5CObEq_ehp_W6UmB3VpcngV3krkn_0savHfOW4Q0Tcd7IELhERKlJWm5Gw=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.trailrush303",
+      "title": "Trail Rush",
+      "titleAr": "Trail Rush",
+      "icon": "https://play-lh.googleusercontent.com/g4oXBDilEQwtzTXOsCI6_ociYuBszFQbuSMZv-i6aOIyLnZT0x8ROdjGiPySAIhSKYLVlz-y6By3PIPEIT6bBRg=w144-h144",
       "installs": "1+"
     },
     {
@@ -173,6 +411,27 @@
       "titleAr": "Cartbound",
       "icon": "https://play-lh.googleusercontent.com/vXFYL4mMHpK6UNw3vbUu91VgGtGCj5RN2GWAh1p7gKszAZzCing6tNTF1yEkc1Ol-YD38730geNgazNZjKkvbg=w144-h144",
       "installs": "1+"
+    },
+    {
+      "package": "com.kg.blastshift303",
+      "title": "Blast Shift",
+      "titleAr": "Blast Shift",
+      "icon": "https://play-lh.googleusercontent.com/-DKsbIA0UcECjBZhUr5t56znXltl6Kqj-ixgHLQkF-1ZDdl30FcrIHyFWF8QaIfEn0AEp4aRj18CkimyYjT0WJg=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.fortressfling303",
+      "title": "Fortress Fling",
+      "titleAr": "Fortress Fling",
+      "icon": "https://play-lh.googleusercontent.com/XUUP0mIDNJzVqIngp-p0CoF0c9cD7RNPkKxvbYvzJ8gwx_YpEZ8Nw-oXzTYLmTudcDbIOwLgJRkasEhyRpUN=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.spiderman2enterelectro",
+      "title": "فارس الخيوط",
+      "titleAr": "فارس الخيوط",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOesoMdk5GpyGdDufipgdUfkkakMTzCjJNSokV6kYgRquPXc8GobYuIO7PdqtAxk1cZxDPGjZ9U_uOoA6qiFVre7iczA=w144-h144",
+      "installs": "0+"
     },
     {
       "package": "com.kg.superpunch303",
@@ -186,6 +445,20 @@
       "title": "Parking Adventure",
       "titleAr": "Parking Adventure",
       "icon": "https://play-lh.googleusercontent.com/d1mC1M2gSE5vby5DOQ6TB38OJe4W0Z8p-oCzKlfSSVhSQ0l2iTEMmtxlg7qYs2InG05jM0adyOChbPlETxk5ow=w144-h144",
+      "installs": "0+"
+    },
+    {
+      "package": "com.kg.neonblockstrike303",
+      "title": "Neon Blockstrike",
+      "titleAr": "Neon Blockstrike",
+      "icon": "https://play-lh.googleusercontent.com/szAMW33GUMccz5RP46q_UK_Ne_5akL_KGPw54GMl7A9l96NI83RkIW6syh7zvlW6lEabG4YT-IWoESoBL4Bw=w144-h144",
+      "installs": "0+"
+    },
+    {
+      "package": "com.kg.territorydash303",
+      "title": "Territory Dash",
+      "titleAr": "Territory Dash",
+      "icon": "https://play-lh.googleusercontent.com/Wg_iTvuimPbRzXem4bCmjJARk8Neo8MpEWBPGj6uTfNHsqFvEGZpD73MW3kRsO3IZnvPrInRlcRJRsNZSY1GFg=w144-h144",
       "installs": "0+"
     }
   ]
