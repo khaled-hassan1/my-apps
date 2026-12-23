@@ -1,0 +1,67 @@
+{
+  "apps": [
+    {
+      "package": "com.anime.mpc3_anime_free",
+      "title": "Dubbed Anime Movies",
+      "titleAr": "أفلام أنمي مدبلجة",
+      "icon": "https://play-lh.googleusercontent.com/nISZS9IqoMlO0RBg-AgP7Oz7u1q-lFnQ2-Ky4SFIQ-0RDXTt4VGSIIODRfgIL77UL2Hq2lTmYQ-l_8l-Yn2-mQ=w144-h144",
+      "installs": "500K+"
+    },
+    {
+      "package": "com.anime.mpc3_anime",
+      "title": "كرتون مدبلج",
+      "titleAr": "كرتون مدبلج",
+      "icon": "https://play-lh.googleusercontent.com/kuFOkLUbmgW0_XMmdMSFvHAvxpzOLbn2OrvYATSnCusFyNgQp76UAW5hyWfGA4Oqo2u8IjQujmNkbncMf0avNYw=w144-h144",
+      "installs": "100K+"
+    },
+    {
+      "package": "com.code.world_movies_series",
+      "title": "عالم الأفلام والمسلسلات",
+      "titleAr": "عالم الأفلام والمسلسلات",
+      "icon": "https://play-lh.googleusercontent.com/9EOFTAhcvn459L1qiHSfqGicNXQNRv9DFhe9sqmWoQ068jXI7nyDOIvmAoTaSIyYnIMFCIrkmwpCW8g2cQqbjHc=w144-h144",
+      "installs": "100K+"
+    },
+    {
+      "package": "com.az.all_sites_anime",
+      "title": "عالم الأنمي – Anime World",
+      "titleAr": "عالم الأنمي – Anime world",
+      "icon": "https://play-lh.googleusercontent.com/mcnvOZnLyqzO9hXnQ1nBjD-RJd8_swSxQAKgIbVbr0mqHdxVj5vJwKaZsmiVIiMYeSFeDEUXVUgfOmV9bUBw=w144-h144",
+      "installs": "10K+"
+    },
+    {
+      "package": "com.syriaproxy.app",
+      "title": "Syria Proxy: VPN سوري لشام كاش",
+      "titleAr": "Syria Proxy: VPN سوري لشام كاش",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGQxNvMAvjkGL9tbweDU2nHsa20TAGgEWZqV9CGIYwSZIY5TF3zwR3VOFTvoGdkoznN_cmKzos3IhjXTYvJ3jOw01fxUE8=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.kg.retrohub",
+      "title": "دوسة: دليل ألعاب كلاسيكية",
+      "titleAr": "دوسة: دليل ألعاب كلاسيكية",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbg3AkScZg_zpQRmvYqw4RLOJ3reDCcgJJmxSEBfF3RRXV-J8ChtOXpuazMsqi9mhLzV-yC8WzGbamhfngAMYENXBf5A=w144-h144",
+      "installs": "500+"
+    },
+    {
+      "package": "com.chickvip.app",
+      "title": "Chick VIP",
+      "titleAr": "Chick VIP",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbndYvnjw5DOpHH57R8rxsHkfaQLkDB8EA7_wmI36hEXDS2Lu5aHBsZzAFThmRrPctRTKlKQDJDQsWSnZoirZV773fb_gk=w144-h144",
+      "installs": "500+"
+    },
+    {
+      "package": "app.limra.chat",
+      "title": "Limra Chat - غرف دردشة صوتية",
+      "titleAr": "Limra Chat - غرف دردشة صوتية",
+      "icon": "https://play-lh.googleusercontent.com/exH43TfiXrfapUoZXekfjtyYcv4Ykr8GJgUvQvLv1EicHlpGVf2KpJmdFIRuiBTUyeFFufuOEU_GBcBEpLiD=w144-h144",
+      "installs": "100+"
+    },
+    {
+      "package": "com.aliesmaiel.thabat",
+      "title": "ثبات: يومك في طاعة الله",
+      "titleAr": "ثبات: يومك في طاعة الله",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYnr6hrE3_T6ZmUoEhKpQzhDnmVVSPGylGGgD2Rq1EZ7KGlVoP0Qu-kHfH0f0bT0fBmLPPJhmeVUJpHx4l-0kj7BZdpgPA=w144-h144",
+      "installs": "100+"
+    }
+  ]
+}
