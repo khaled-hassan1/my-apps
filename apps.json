@@ -29,32 +29,11 @@
       "installs": "10K+"
     },
     {
-      "package": "com.syriaproxy.app",
-      "title": "Syria Proxy: VPN سوري لشام كاش",
-      "titleAr": "Syria Proxy: VPN سوري لشام كاش",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGQxNvMAvjkGL9tbweDU2nHsa20TAGgEWZqV9CGIYwSZIY5TF3zwR3VOFTvoGdkoznN_cmKzos3IhjXTYvJ3jOw01fxUE8=w144-h144",
-      "installs": "1K+"
-    },
-    {
       "package": "com.kg.retrohub",
       "title": "دوسة: دليل ألعاب كلاسيكية",
       "titleAr": "دوسة: دليل ألعاب كلاسيكية",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbg3AkScZg_zpQRmvYqw4RLOJ3reDCcgJJmxSEBfF3RRXV-J8ChtOXpuazMsqi9mhLzV-yC8WzGbamhfngAMYENXBf5A=w144-h144",
       "installs": "500+"
-    },
-    {
-      "package": "com.chickvip.app",
-      "title": "Chick VIP",
-      "titleAr": "Chick VIP",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbndYvnjw5DOpHH57R8rxsHkfaQLkDB8EA7_wmI36hEXDS2Lu5aHBsZzAFThmRrPctRTKlKQDJDQsWSnZoirZV773fb_gk=w144-h144",
-      "installs": "500+"
-    },
-    {
-      "package": "app.limra.chat",
-      "title": "Limra Chat - غرف دردشة صوتية",
-      "titleAr": "Limra Chat - غرف دردشة صوتية",
-      "icon": "https://play-lh.googleusercontent.com/exH43TfiXrfapUoZXekfjtyYcv4Ykr8GJgUvQvLv1EicHlpGVf2KpJmdFIRuiBTUyeFFufuOEU_GBcBEpLiD=w144-h144",
-      "installs": "100+"
     },
     {
       "package": "com.aliesmaiel.thabat",
@@ -99,13 +78,6 @@
       "installs": "10+"
     },
     {
-      "package": "com.tadween.tadween",
-      "title": "تدوين | نوته",
-      "titleAr": "تدوين | نوته",
-      "icon": "https://play-lh.googleusercontent.com/UXyaklecbolZR2OD4myci4k2LqrDJ22CzS-VHnmC32JOWrpMKJSDcFQj1Ce4yKGtXnuu-f1fKhx0f0EvlTLoZw=w144-h144",
-      "installs": "10+"
-    },
-    {
       "package": "com.kg.bmxstunts3d303",
       "title": "BMX Stunts 3D",
       "titleAr": "BMX Stunts 3D",
@@ -131,13 +103,6 @@
       "title": "Game Harbor",
       "titleAr": "Game Harbor",
       "icon": "https://play-lh.googleusercontent.com/7_WzzvCOCcbadYXSY7q8DqEtJZxNao0qKdYZ3DGqDMI7EH9qaLaFJ07-p936OjZhfoL9oQ77HIoS-mDdkLx0fe4=w144-h144",
-      "installs": "10+"
-    },
-    {
-      "package": "app.web.elwafaa_pharmacy.twa",
-      "title": "صيدليات الوفاء",
-      "titleAr": "صيدليات الوفاء",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDH8x002zUnW2Rc9nFTTJTtM7y5sES06ZsxwbCkB5BcXaEbxe4tw8upuLeXrw6dyK5060PhVfOMn6exkiQS4RDntSooA=w144-h144",
       "installs": "10+"
     },
     {
@@ -204,24 +169,10 @@
       "installs": "1+"
     },
     {
-      "package": "com.bladi.player",
-      "title": "Bladi Player",
-      "titleAr": "Bladi Player",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ77AXCFAz1Av5QVwvO1JDy8276SyJv2eqemBRW98-LHpMOA2anskfOPKwnZke8c4vcobey06m1dICKZQIf-ylnpNO_53Vj=w144-h144",
-      "installs": "0+"
-    },
-    {
       "package": "com.kg.superpunch303",
       "title": "Ninja Punch: Jump Rush",
       "titleAr": "Ninja Punch: Jump Rush",
       "icon": "https://play-lh.googleusercontent.com/WSyuwoXheG90JNg1yamnqvLrzIyWSGSyDFb66c37B8OP_og0ZalDpr0yWdVc20C1vQHDgeT3SvU5GhPnuh-MOQ=w144-h144",
-      "installs": "0+"
-    },
-    {
-      "package": "app.web.elwafaa_pharmacy.driver.twa",
-      "title": "دليفري صيدليات الوفاء",
-      "titleAr": "دليفري صيدليات الوفاء",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYbSGao_pLdgn7YWVmQNoFlLi-7YygqFXGBRkkPkVcWlDWPjVsBanessAFcp4aLe-FCEA70fcIXGpVqPcXFwWpveBolEQ=w144-h144",
       "installs": "0+"
     },
     {
