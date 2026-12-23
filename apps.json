@@ -1,4 +1,9 @@
 {
+  "headingAr": "تطبيقات عملائنا",
+  "heading": "Our clients' apps",
+  "badgeAr": "برعاية",
+  "badge": "Sponsored",
+  "contact": "",
   "apps": [
     {
       "package": "com.anime.mpc3_anime_free",
