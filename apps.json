@@ -95,6 +95,13 @@
       "title": "Planet Smash 3D",
       "titleAr": "Planet Smash 3D",
       "icon": "https://play-lh.googleusercontent.com/0-_WkBDbFgf4mwJeUtjHidSWORi3Iek_s6damKGBpfHlNQoPNKYkLgn9TGQfsjHc7DdarmKGyNozLwNgGtWIJw=w144-h144",
+      "installs": "1K+"
+    },
+    {
+      "package": "com.kg.retrohub",
+      "title": "دوسة: دليل ألعاب كلاسيكية",
+      "titleAr": "دوسة: دليل ألعاب كلاسيكية",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbg3AkScZg_zpQRmvYqw4RLOJ3reDCcgJJmxSEBfF3RRXV-J8ChtOXpuazMsqi9mhLzV-yC8WzGbamhfngAMYENXBf5A=w144-h144",
       "installs": "500+"
     },
     {
@@ -102,13 +109,6 @@
       "title": "Game World",
       "titleAr": "عالم الألعاب",
       "icon": "https://play-lh.googleusercontent.com/8tkpmyl56aBCZHu76sQOo5NkLZ3ttG4PCfdDismTDdFN6FxKaJBumr5pEq4ME-T6ovZDNwi2MGBQSE_62RGwCg=w144-h144",
-      "installs": "500+"
-    },
-    {
-      "package": "com.kg.retrohub",
-      "title": "دوسة: دليل ألعاب كلاسيكية",
-      "titleAr": "دوسة: دليل ألعاب كلاسيكية",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZbg3AkScZg_zpQRmvYqw4RLOJ3reDCcgJJmxSEBfF3RRXV-J8ChtOXpuazMsqi9mhLzV-yC8WzGbamhfngAMYENXBf5A=w144-h144",
       "installs": "500+"
     },
     {
@@ -147,6 +147,13 @@
       "installs": "100+"
     },
     {
+      "package": "com.khaled.castle_battle",
+      "title": "حرب القلاع | Castle Wars",
+      "titleAr": "حرب القلاع | Castle Wars",
+      "icon": "https://play-lh.googleusercontent.com/qRsxvjCbTnafOB3YoxA7ooRtXrpvYcU9DsxgiVLXIreZdkgxrAiBqhwMwABuii9k8jaMOJ_ttDZNkuDNLHOTsA4=w144-h144",
+      "installs": "50+"
+    },
+    {
       "package": "com.kg.hillclimbdrive303",
       "title": "Moto Trap",
       "titleAr": "Moto Trap",
@@ -165,13 +172,6 @@
       "title": "Crash Lab: Ragdoll Rally",
       "titleAr": "Crash Lab: Ragdoll Rally",
       "icon": "https://play-lh.googleusercontent.com/HERv8tyLs1yfgJ7WIdVqvvZjIpzNDbfTqYPlAk2QhI91FijZkVidlQAqVV9qVRCXsRgEMlkopwQ_axWLXLIcops=w144-h144",
-      "installs": "50+"
-    },
-    {
-      "package": "com.khaled.castle_battle",
-      "title": "حرب القلاع | Castle Wars",
-      "titleAr": "حرب القلاع | Castle Wars",
-      "icon": "https://play-lh.googleusercontent.com/qRsxvjCbTnafOB3YoxA7ooRtXrpvYcU9DsxgiVLXIreZdkgxrAiBqhwMwABuii9k8jaMOJ_ttDZNkuDNLHOTsA4=w144-h144",
       "installs": "50+"
     },
     {
@@ -203,13 +203,6 @@
       "installs": "10+"
     },
     {
-      "package": "com.kg.trafficroad303",
-      "title": "Traffic Road",
-      "titleAr": "Traffic Road",
-      "icon": "https://play-lh.googleusercontent.com/e1zJJuC30ZFoW47oBt2RGeYzlCrxPUnoPeRFH0OIRORc5s_SPU_BLetxblF90D7U_K2qgAgLVKqCswd60225Ew=w144-h144",
-      "installs": "10+"
-    },
-    {
       "package": "com.kg.bmxstunts3d303",
       "title": "BMX Stunts 3D",
       "titleAr": "BMX Stunts 3D",
@@ -221,13 +214,6 @@
       "title": "Ragdoll Physics Lab",
       "titleAr": "Ragdoll Physics Lab",
       "icon": "https://play-lh.googleusercontent.com/sNC35BFZs4NpkDwK1_oW43SWWwzO7bvObSXPXjgi0x9vlS3RWbPJNuCxl1OOywWvH7KToAOwQ1kPjRqmra5gOPk=w144-h144",
-      "installs": "10+"
-    },
-    {
-      "package": "com.nasaqscan.app",
-      "title": "نسق سكان: ماسح ضوئي",
-      "titleAr": "نسق سكان: ماسح ضوئي",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbozlUzUq-Lp9p2TAcr1Fox4zd5838U50IZtqqWnDsmvVHRjhdEryT6BkjgRmyWDG90o6gZNwZq3CZtRiVe4-Lc07EE65XE=w144-h144",
       "installs": "10+"
     },
     {
@@ -270,6 +256,20 @@
       "title": "اكسر الملل: ألعاب ومواقع ممتعة",
       "titleAr": "اكسر الملل: ألعاب ومواقع ممتعة",
       "icon": "https://play-lh.googleusercontent.com/DnGuidlORCx0I1lZ3WPuTqzBpnbr7PqlffYb96gDWZS7XGFPFJHyhq3J2UTX1T9xzr5qfFx0FdHbbOL7HgYxWQ=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.kg.trafficroad303",
+      "title": "Traffic Road",
+      "titleAr": "Traffic Road",
+      "icon": "https://play-lh.googleusercontent.com/e1zJJuC30ZFoW47oBt2RGeYzlCrxPUnoPeRFH0OIRORc5s_SPU_BLetxblF90D7U_K2qgAgLVKqCswd60225Ew=w144-h144",
+      "installs": "10+"
+    },
+    {
+      "package": "com.nasaqscan.app",
+      "title": "نسق سكان: ماسح ضوئي",
+      "titleAr": "نسق سكان: ماسح ضوئي",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbozlUzUq-Lp9p2TAcr1Fox4zd5838U50IZtqqWnDsmvVHRjhdEryT6BkjgRmyWDG90o6gZNwZq3CZtRiVe4-Lc07EE65XE=w144-h144",
       "installs": "10+"
     },
     {
@@ -350,13 +350,6 @@
       "installs": "1+"
     },
     {
-      "package": "com.kg.jetpackdash303",
-      "title": "Worm Escape",
-      "titleAr": "Worm Escape",
-      "icon": "https://play-lh.googleusercontent.com/J_CMRKrBK-UOgMRPwhTqb1sEFx7ijlSC9aqXgKDEUbfExEZdgjNrHUHyHdBrKuK3ZEE3ds0rdBqRUeeZnVcz=w144-h144",
-      "installs": "1+"
-    },
-    {
       "package": "com.kg.turboflip303",
       "title": "Turbo Flip",
       "titleAr": "Turbo Flip",
@@ -382,6 +375,13 @@
       "title": "Orbit Merge",
       "titleAr": "Orbit Merge",
       "icon": "https://play-lh.googleusercontent.com/5aWeHtZQ91nhFf3yZ8p4jBclH0gFRd03pINv-MqDxjzMXkJVr5yBgPL6j6qlSrBjL6G-Jd9mw5U6qw_Xbf1PjQ=w144-h144",
+      "installs": "1+"
+    },
+    {
+      "package": "com.kg.jetpackdash303",
+      "title": "Worm Escape",
+      "titleAr": "Worm Escape",
+      "icon": "https://play-lh.googleusercontent.com/J_CMRKrBK-UOgMRPwhTqb1sEFx7ijlSC9aqXgKDEUbfExEZdgjNrHUHyHdBrKuK3ZEE3ds0rdBqRUeeZnVcz=w144-h144",
       "installs": "1+"
     },
     {
